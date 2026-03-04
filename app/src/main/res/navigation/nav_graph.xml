@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/productListFragment">
+
+    <action
+        android:id="@+id/action_global_productListFragment"
+        app:destination="@id/productListFragment"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true"/>
+
+    <fragment
+        android:id="@+id/productListFragment"
+        android:name="com.app.shoesapp.fragment.ProductListFragment"
+        android:label="Productos"
+        tools:layout="@layout/fragment_product_list">
+
+        <action
+            android:id="@+id/action_productList_to_productDetail"
+            app:destination="@id/productDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/productDetailFragment"
+        android:name="com.app.shoesapp.fragment.ProductDetailFragment"
+        android:label="Detalle del Producto"
+        tools:layout="@layout/fragment_product_detail">
+
+        <argument
+            android:name="product"
+            app:argType="com.app.shoesapp.model.Item" />
+
+        <action
+            android:id="@+id/action_productDetail_to_cart"
+            app:destination="@id/cartFragment"/>
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.app.shoesapp.fragment.CartFragment"
+        android:label="Carrito"
+        tools:layout="@layout/fragment_cart" />
+
+</navigation>

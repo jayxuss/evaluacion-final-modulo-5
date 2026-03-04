@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Shoes Tap</string>
+    <string name="title_products">Productos</string>
+    <string name="title_cart">Carrito</string>
+    <string name="add_to_cart">Agregar al Carrito</string>
+    <string name="empty_cart">Tu carrito está vacío</string>
+    <string name="clear_cart">Vaciar Carrito</string>
+    <string name="total">Total: $%.2f</string>
+    <string name="product_added">Producto agregado al carrito</string>
+    <string name="product_removed">Producto eliminado</string>
+    <string name="cart_cleared">Carrito vaciado</string>
+    <string name="confirm_clear_cart">¿Estás seguro de que deseas vaciar todo el carrito?</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+</resources>

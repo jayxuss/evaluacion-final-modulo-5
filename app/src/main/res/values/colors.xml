@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores principales -->
+    <color name="primary_color">#FF6B35</color>
+    <color name="primary_dark">#E55A2B</color>
+    <color name="accent_color">#FF8C42</color>
+
+    <!-- Colores de texto -->
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#7F8C8D</color>
+
+    <!-- Colores de fondo -->
+    <color name="background_light">#F8F9FA</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Colores de estado -->
+    <color name="error_color">#E74C3C</color>
+    <color name="success_color">#27AE60</color>
+    <color name="divider_color">#E0E0E0</color>
+
+    <!-- Colores del bottom navigation -->
+    <color name="bottom_nav_selected">#FF6B35</color>
+    <color name="bottom_nav_unselected">#7F8C8D</color>
+</resources>
